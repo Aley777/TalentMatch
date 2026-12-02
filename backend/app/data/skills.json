@@ -1,0 +1,617 @@
+[
+ {
+  "name": "JavaScript",
+  "category": "Frontend",
+  "aliases": [
+   "javascript",
+   "js",
+   "es6",
+   "ecmascript"
+  ],
+  "related": {
+   "TypeScript": 0.7
+  }
+ },
+ {
+  "name": "TypeScript",
+  "category": "Frontend",
+  "aliases": [
+   "typescript"
+  ],
+  "related": {
+   "JavaScript": 0.6
+  }
+ },
+ {
+  "name": "React",
+  "category": "Frontend",
+  "aliases": [
+   "react",
+   "reactjs",
+   "react.js",
+   "next.js",
+   "nextjs"
+  ],
+  "related": {
+   "Vue": 0.5,
+   "Angular": 0.5,
+   "JavaScript": 0.3
+  }
+ },
+ {
+  "name": "Vue",
+  "category": "Frontend",
+  "aliases": [
+   "vue",
+   "vuejs",
+   "vue.js",
+   "nuxt"
+  ],
+  "related": {
+   "React": 0.5,
+   "Angular": 0.4
+  }
+ },
+ {
+  "name": "Angular",
+  "category": "Frontend",
+  "aliases": [
+   "angular",
+   "angularjs"
+  ],
+  "related": {
+   "React": 0.5,
+   "Vue": 0.4,
+   "TypeScript": 0.3
+  }
+ },
+ {
+  "name": "HTML/CSS",
+  "category": "Frontend",
+  "aliases": [
+   "html",
+   "css",
+   "html5",
+   "css3",
+   "sass",
+   "scss",
+   "tailwind",
+   "bootstrap"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Figma",
+  "category": "Tasarım",
+  "aliases": [
+   "figma",
+   "adobe xd",
+   "sketch"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Node.js",
+  "category": "Backend",
+  "aliases": [
+   "node.js",
+   "nodejs",
+   "express.js",
+   "expressjs",
+   "nestjs"
+  ],
+  "related": {
+   "JavaScript": 0.4
+  }
+ },
+ {
+  "name": "Python",
+  "category": "Backend",
+  "aliases": [
+   "python"
+  ],
+  "related": {}
+ },
+ {
+  "name": "FastAPI",
+  "category": "Backend",
+  "aliases": [
+   "fastapi"
+  ],
+  "related": {
+   "Python": 0.4,
+   "Django": 0.6
+  }
+ },
+ {
+  "name": "Django",
+  "category": "Backend",
+  "aliases": [
+   "django",
+   "flask"
+  ],
+  "related": {
+   "Python": 0.4,
+   "FastAPI": 0.6
+  }
+ },
+ {
+  "name": "Java",
+  "category": "Backend",
+  "aliases": [
+   "java",
+   "spring boot",
+   "springboot"
+  ],
+  "related": {
+   "C#": 0.4,
+   "Kotlin": 0.4
+  }
+ },
+ {
+  "name": "C#",
+  "category": "Backend",
+  "aliases": [
+   "c#",
+   ".net",
+   "asp.net",
+   "dotnet"
+  ],
+  "related": {
+   "Java": 0.4
+  }
+ },
+ {
+  "name": "Go",
+  "category": "Backend",
+  "aliases": [
+   "golang",
+   "go lang"
+  ],
+  "related": {}
+ },
+ {
+  "name": "PHP",
+  "category": "Backend",
+  "aliases": [
+   "php"
+  ],
+  "related": {
+   "Laravel": 0.6
+  }
+ },
+ {
+  "name": "Laravel",
+  "category": "Backend",
+  "aliases": [
+   "laravel"
+  ],
+  "related": {
+   "PHP": 0.6
+  }
+ },
+ {
+  "name": "Ruby",
+  "category": "Backend",
+  "aliases": [
+   "ruby",
+   "ruby on rails"
+  ],
+  "related": {}
+ },
+ {
+  "name": "REST API",
+  "category": "Backend",
+  "aliases": [
+   "rest api",
+   "restful",
+   "rest apis",
+   "web api",
+   "graphql",
+   "api geliştirme"
+  ],
+  "related": {
+   "Node.js": 0.3,
+   "FastAPI": 0.4,
+   "Django": 0.4
+  }
+ },
+ {
+  "name": "SQL",
+  "category": "Veri",
+  "aliases": [
+   "sql",
+   "mysql",
+   "sqlite",
+   "mssql",
+   "sql server",
+   "t-sql",
+   "oracle"
+  ],
+  "related": {
+   "PostgreSQL": 0.9
+  }
+ },
+ {
+  "name": "PostgreSQL",
+  "category": "Veri",
+  "aliases": [
+   "postgresql",
+   "postgres"
+  ],
+  "related": {
+   "SQL": 0.6
+  }
+ },
+ {
+  "name": "MongoDB",
+  "category": "Veri",
+  "aliases": [
+   "mongodb",
+   "nosql"
+  ],
+  "related": {
+   "SQL": 0.2
+  }
+ },
+ {
+  "name": "Redis",
+  "category": "Veri",
+  "aliases": [
+   "redis",
+   "memcached"
+  ],
+  "related": {
+   "MongoDB": 0.3
+  }
+ },
+ {
+  "name": "Kafka",
+  "category": "Veri",
+  "aliases": [
+   "kafka",
+   "rabbitmq",
+   "message queue",
+   "mesaj kuyruğu"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Elasticsearch",
+  "category": "Veri",
+  "aliases": [
+   "elasticsearch",
+   "elk",
+   "opensearch"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Pandas",
+  "category": "Veri",
+  "aliases": [
+   "pandas",
+   "numpy",
+   "veri analizi",
+   "data analysis"
+  ],
+  "related": {
+   "Python": 0.3
+  }
+ },
+ {
+  "name": "Docker",
+  "category": "DevOps",
+  "aliases": [
+   "docker",
+   "docker-compose",
+   "konteyner"
+  ],
+  "related": {
+   "Kubernetes": 0.6
+  }
+ },
+ {
+  "name": "Kubernetes",
+  "category": "DevOps",
+  "aliases": [
+   "kubernetes",
+   "k8s",
+   "helm"
+  ],
+  "related": {
+   "Docker": 0.4
+  }
+ },
+ {
+  "name": "CI/CD",
+  "category": "DevOps",
+  "aliases": [
+   "ci/cd",
+   "jenkins",
+   "github actions",
+   "gitlab ci"
+  ],
+  "related": {
+   "Docker": 0.2
+  }
+ },
+ {
+  "name": "Terraform",
+  "category": "DevOps",
+  "aliases": [
+   "terraform",
+   "infrastructure as code",
+   "ansible"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Linux",
+  "category": "DevOps",
+  "aliases": [
+   "linux",
+   "ubuntu",
+   "bash",
+   "shell scripting"
+  ],
+  "related": {}
+ },
+ {
+  "name": "AWS",
+  "category": "Bulut",
+  "aliases": [
+   "aws",
+   "amazon web services",
+   "azure",
+   "gcp",
+   "google cloud"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Git",
+  "category": "Araçlar",
+  "aliases": [
+   "git",
+   "github",
+   "gitlab",
+   "bitbucket"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Machine Learning",
+  "category": "Yapay Zeka",
+  "aliases": [
+   "machine learning",
+   "makine öğrenmesi",
+   "makine öğrenimi",
+   "scikit-learn",
+   "sklearn",
+   "derin öğrenme",
+   "deep learning"
+  ],
+  "related": {
+   "TensorFlow": 0.7,
+   "PyTorch": 0.7
+  }
+ },
+ {
+  "name": "TensorFlow",
+  "category": "Yapay Zeka",
+  "aliases": [
+   "tensorflow",
+   "keras"
+  ],
+  "related": {
+   "PyTorch": 0.7,
+   "Machine Learning": 0.4
+  }
+ },
+ {
+  "name": "PyTorch",
+  "category": "Yapay Zeka",
+  "aliases": [
+   "pytorch"
+  ],
+  "related": {
+   "TensorFlow": 0.7,
+   "Machine Learning": 0.4
+  }
+ },
+ {
+  "name": "NLP",
+  "category": "Yapay Zeka",
+  "aliases": [
+   "nlp",
+   "doğal dil işleme",
+   "natural language processing",
+   "llm",
+   "transformers"
+  ],
+  "related": {
+   "Machine Learning": 0.3
+  }
+ },
+ {
+  "name": "Power BI",
+  "category": "Analitik",
+  "aliases": [
+   "power bi",
+   "powerbi",
+   "tableau",
+   "looker"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Excel",
+  "category": "Analitik",
+  "aliases": [
+   "excel",
+   "google sheets"
+  ],
+  "related": {}
+ },
+ {
+  "name": "İstatistik",
+  "category": "Analitik",
+  "aliases": [
+   "istatistik",
+   "statistics",
+   "a/b test",
+   "hipotez testi"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Kotlin",
+  "category": "Mobil",
+  "aliases": [
+   "kotlin"
+  ],
+  "related": {
+   "Java": 0.5,
+   "Swift": 0.4
+  }
+ },
+ {
+  "name": "Swift",
+  "category": "Mobil",
+  "aliases": [
+   "swift",
+   "swiftui"
+  ],
+  "related": {
+   "Kotlin": 0.4
+  }
+ },
+ {
+  "name": "React Native",
+  "category": "Mobil",
+  "aliases": [
+   "react native"
+  ],
+  "related": {
+   "React": 0.6,
+   "Flutter": 0.5
+  }
+ },
+ {
+  "name": "Flutter",
+  "category": "Mobil",
+  "aliases": [
+   "flutter",
+   "dart"
+  ],
+  "related": {
+   "React Native": 0.5
+  }
+ },
+ {
+  "name": "Test Otomasyonu",
+  "category": "Kalite",
+  "aliases": [
+   "unit test",
+   "jest",
+   "pytest",
+   "selenium",
+   "cypress",
+   "test otomasyonu",
+   "tdd",
+   "birim test"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Mikroservis",
+  "category": "Mimari",
+  "aliases": [
+   "mikroservis",
+   "microservices",
+   "microservice"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Sistem Tasarımı",
+  "category": "Mimari",
+  "aliases": [
+   "sistem tasarımı",
+   "system design",
+   "yazılım mimarisi",
+   "design patterns",
+   "tasarım desenleri"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Siber Güvenlik",
+  "category": "Güvenlik",
+  "aliases": [
+   "siber güvenlik",
+   "cybersecurity",
+   "owasp",
+   "penetrasyon testi"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Agile",
+  "category": "Süreç",
+  "aliases": [
+   "agile",
+   "scrum",
+   "kanban",
+   "çevik"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Proje Yönetimi",
+  "category": "Süreç",
+  "aliases": [
+   "proje yönetimi",
+   "project management",
+   "jira",
+   "pmp"
+  ],
+  "related": {
+   "Agile": 0.4
+  }
+ },
+ {
+  "name": "Liderlik",
+  "category": "Süreç",
+  "aliases": [
+   "takım liderliği",
+   "team lead",
+   "tech lead",
+   "mentorluk",
+   "liderlik"
+  ],
+  "related": {}
+ },
+ {
+  "name": "Ürün Yönetimi",
+  "category": "Ürün",
+  "aliases": [
+   "ürün yönetimi",
+   "product management",
+   "kullanıcı araştırması"
+  ],
+  "related": {}
+ },
+ {
+  "name": "İngilizce",
+  "category": "Dil",
+  "aliases": [
+   "ingilizce",
+   "english",
+   "ielts",
+   "toefl"
+  ],
+  "related": {}
+ }
+]
